@@ -1,5 +1,12 @@
 # erp_calculator
 
+[![pub package](https://img.shields.io/pub/v/erp_calculator.svg?logo=dart)](https://pub.dev/packages/erp_calculator)
+[![pub points](https://img.shields.io/pub/points/erp_calculator?logo=dart)](https://pub.dev/packages/erp_calculator/score)
+[![likes](https://img.shields.io/pub/likes/erp_calculator?logo=dart)](https://pub.dev/packages/erp_calculator/score)
+[![CI](https://github.com/AhmedRedagh/erp_calculator-main/actions/workflows/ci.yml/badge.svg)](https://github.com/AhmedRedagh/erp_calculator-main/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![Live demo](https://img.shields.io/badge/demo-live-00d4aa.svg)](https://ahmedredagh.github.io/erp_calculator-main/)
+
 `erp_calculator` is a pure Dart billing engine for ERP, POS, checkout, and invoicing flows.
 It calculates taxes, discounts, and final totals with a step-by-step audit trail so the result is both accurate and explainable.
 
