@@ -58,9 +58,8 @@ abstract final class BillingEngine {
       billDiscountAmount: billDiscountAmount,
       billDiscountImpactOnGross: billDiscountImpactOnGross,
       billDiscountDisplayPercentage: billDiscountDisplayPercentage,
-      billDiscountPercentageOfSubtotalGross: subtotalGross > 0
-          ? (billDiscountAmount / subtotalGross) * 100
-          : 0.0,
+      billDiscountPercentageOfSubtotalGross:
+          subtotalGross > 0 ? (billDiscountAmount / subtotalGross) * 100 : 0.0,
       totalNet: totalNet,
       totalTax: totalTax,
       totalGross: totalGross,
@@ -341,9 +340,8 @@ abstract final class BillingEngine {
     var total = 0.0;
 
     for (final discount in billDiscounts.where((d) => d.value > 0)) {
-      final base = discount.applyOn == DiscountApplyOn.gross
-          ? runningGross
-          : runningNet;
+      final base =
+          discount.applyOn == DiscountApplyOn.gross ? runningGross : runningNet;
       final amount = _discountAmount(discount.type, discount.value, base);
       total += amount;
 

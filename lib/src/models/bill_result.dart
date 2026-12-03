@@ -132,7 +132,8 @@ class BillResult {
           totalSaved == other.totalSaved &&
           overallDiscountPercentage == other.overallDiscountPercentage &&
           billDiscountImpactOnGross == other.billDiscountImpactOnGross &&
-          billDiscountDisplayPercentage == other.billDiscountDisplayPercentage &&
+          billDiscountDisplayPercentage ==
+              other.billDiscountDisplayPercentage &&
           billDiscountPercentageOfSubtotalGross ==
               other.billDiscountPercentageOfSubtotalGross;
 
