@@ -51,11 +51,11 @@ class BillDiscount {
     DiscountApplyOn? applyOn,
   }) =>
       BillDiscount(
-      id: id ?? this.id,
-      value: value ?? this.value,
-      type: type ?? this.type,
-      applyOn: applyOn ?? this.applyOn,
-    );
+        id: id ?? this.id,
+        value: value ?? this.value,
+        type: type ?? this.type,
+        applyOn: applyOn ?? this.applyOn,
+      );
 
   @override
   bool operator ==(Object other) =>

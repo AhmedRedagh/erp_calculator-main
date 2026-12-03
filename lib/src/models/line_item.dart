@@ -85,17 +85,17 @@ class LineItem {
     DiscountApplyOn? discountApplyOn,
   }) =>
       LineItem(
-      id: id ?? this.id,
-      name: name ?? this.name,
-      unitPrice: unitPrice ?? this.unitPrice,
-      qty: qty ?? this.qty,
-      taxMode: taxMode ?? this.taxMode,
-      taxRate: taxRate ?? this.taxRate,
-      discountValue:
-          clearDiscount ? null : (discountValue ?? this.discountValue),
-      discountType: discountType ?? this.discountType,
-      discountApplyOn: discountApplyOn ?? this.discountApplyOn,
-    );
+        id: id ?? this.id,
+        name: name ?? this.name,
+        unitPrice: unitPrice ?? this.unitPrice,
+        qty: qty ?? this.qty,
+        taxMode: taxMode ?? this.taxMode,
+        taxRate: taxRate ?? this.taxRate,
+        discountValue:
+            clearDiscount ? null : (discountValue ?? this.discountValue),
+        discountType: discountType ?? this.discountType,
+        discountApplyOn: discountApplyOn ?? this.discountApplyOn,
+      );
 
   @override
   bool operator ==(Object other) =>

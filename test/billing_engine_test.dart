@@ -349,10 +349,15 @@ void main() {
       expect(r(result.subtotalNet), r(200 / 1.15));
       expect(result.billDiscountAmount, r(10));
       expect(result.billDiscountImpactOnGross, r(10));
-      expect(result.billDiscountDisplayPercentage, r((10 / (200 / 1.15)) * 100));
+      expect(
+        result.billDiscountDisplayPercentage,
+        r((10 / (200 / 1.15)) * 100),
+      );
     });
 
-    test('bill fixed discount on net keeps entered amount in billDiscountAmount', () {
+    test(
+        'bill fixed discount on net keeps entered amount in billDiscountAmount',
+        () {
       final result = BillingEngine.calculate(
         items: [
           const LineItem(

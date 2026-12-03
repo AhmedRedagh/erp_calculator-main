@@ -24,5 +24,8 @@ jobs:
           sdk: ${{ matrix.sdk }}
       # example/ is a Flutter app; the runner only has the Dart SDK.
       - run: dart pub get --no-example
+      # Formatter output differs across SDK versions, so only check it on stable.
+      - if: matrix.sdk == 'stable'
+        run: dart format --output=none --set-exit-if-changed lib test
       - run: dart analyze lib test
       - run: dart test

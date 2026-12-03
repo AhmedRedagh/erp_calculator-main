@@ -82,8 +82,7 @@ class LineItemResult {
           displayDiscountPercentage == other.displayDiscountPercentage;
 
   @override
-  int get hashCode =>
-      Object.hash(
+  int get hashCode => Object.hash(
         basePrice,
         originalGross,
         net,
