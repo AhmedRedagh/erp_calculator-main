@@ -27,7 +27,7 @@ Add the package to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  erp_calculator: ^1.0.0
+  erp_calculator: ^1.1.0
 ```
 
 Then run:
